@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="红创云——红色文创信息化服务平台，提供红色文创展示、红色文化商城、思政主题促销与红色文化数字资源。">
+  <title>红创云 · 红色文创信息化服务平台</title>
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/layout.css">
+</head>
+<body>
+
+<!-- ============ 头部导航 ============ -->
+<header class="site-header">
+  <div class="container nav">
+    <a href="index.html" class="brand" aria-label="红创云首页">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg" focusable="false">
+          <defs>
+            <linearGradient id="bmR-h" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#C95543"/>
+              <stop offset="0.48" stop-color="#B2342E"/>
+              <stop offset="1" stop-color="#74191F"/>
+            </linearGradient>
+            <linearGradient id="bmG-h" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#F5E4B5"/>
+              <stop offset="0.5" stop-color="#D9BC7E"/>
+              <stop offset="1" stop-color="#A9813C"/>
+            </linearGradient>
+            <linearGradient id="bmP-h" x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0" stop-color="#9A7A38"/>
+              <stop offset="0.45" stop-color="#DEBF85"/>
+              <stop offset="1" stop-color="#AF8A41"/>
+            </linearGradient>
+          </defs>
+          <g class="bm-flag">
+            <path d="M9 9.6C14.5 12.4 19.5 6.4 26.5 8c5 1.2 9.5 4 15.1 2.2L34.8 19.6l7.8 9.8c-6.6.2-11 4.8-17.2 2.6-6.2-2.2-11.2.6-16.4-1.6z" fill="url(#bmR-h)"/>
+            <path d="M23.6 12.8l1.79 4.13 4.49.43-3.38 2.98.98 4.4-3.88-2.29-3.88 2.29.98-4.4-3.38-2.98 4.49-.43z" fill="url(#bmG-h)"/>
+          </g>
+          <rect x="6.4" y="7.4" width="2.8" height="36.2" rx="1.4" fill="url(#bmP-h)"/>
+          <circle cx="7.8" cy="6.3" r="2.5" fill="url(#bmG-h)"/>
+        </svg>
+      </span>
+      <span class="brand-text">
+        <span class="brand-name">红创云</span>
+        <span class="brand-sub">RED CULTURE · 红色文创信息化</span>
+      </span>
+    </a>
+
+    <button class="nav-toggle" type="button" aria-label="打开菜单" aria-expanded="false" aria-controls="navMenu">
+      <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+
+    <nav class="nav-menu" id="navMenu" aria-label="主导航">
+      <a class="nav-link" href="index.html">首页</a>
+      <a class="nav-link" href="showcase.html">文创展示</a>
+      <a class="nav-link" href="mall.html">红色商城</a>
+      <a class="nav-link" href="promo.html">思政专题</a>
+      <a class="nav-link" href="classroom.html">红色课堂</a>
+      <a class="nav-link" href="data.html">数说文创</a>
+      <a class="nav-link" href="about.html">关于我们</a>
+      <a class="nav-cta" href="contact.html">预约合作</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <!-- ============ 首屏轮播 ============ -->
+  <section class="hero">
+    <div class="container">
+      <div class="carousel" data-carousel data-interval="5200" aria-roledescription="carousel" aria-label="红色文创主题轮播">
+
+        <div class="carousel-track" tabindex="0" aria-label="红色文创主题轮播，可用左右方向键切换">
+          <article class="carousel-slide">
+            <img src="images/zunyi-site.jpg" alt="遵义会议会址，党的历史上生死攸关的转折点">
+            <div class="slide-mask"></div>
+            <div class="slide-body">
+              <span class="eyebrow">地标系列 · 遵义会议会址</span>
+              <h2>一场会议，扭转了整个走向</h2>
+              <p>1935 年 1 月的遵义会议，在危急关头挽救了党和红军。会址的拱廊造型，被我们做成了桌面摆件。</p>
+            </div>
+          </article>
+
+          <article class="carousel-slide">
+            <img src="images/yanan-pagoda.jpg" alt="延安宝塔山，红色文化的重要地标">
+            <div class="slide-mask"></div>
+            <div class="slide-body">
+              <span class="eyebrow">RED CULTURE · 红色文创信息化</span>
+              <h2>把红色记忆，做成能带走的文创</h2>
+              <p>从延安宝塔山到南湖红船，我们把散落在各地纪念馆里的故事，整理成可展示、可购买、可教学的数字资源。</p>
+            </div>
+          </article>
+
+          <article class="carousel-slide">
+            <img src="images/nanhu-boat.jpg" alt="嘉兴南湖红船，中国共产党诞生地">
+            <div class="slide-mask"></div>
+            <div class="slide-body">
+              <span class="eyebrow">数字资源 · 让历史可触可感</span>
+              <h2>一艘红船，一段开天辟地的记忆</h2>
+              <p>高清实景影像、历史音频与图文解说同步上线，学校研学、展馆陈列、企业党建都能直接调用。</p>
+            </div>
+          </article>
+
+          <article class="carousel-slide">
+            <img src="images/yanan-museum.jpg" alt="延安革命纪念馆">
+            <div class="slide-mask"></div>
+            <div class="slide-body">
+              <span class="eyebrow">延安精神 · 红色课堂</span>
+              <h2>红色文创进校园，师生同上一堂课</h2>
+              <p>面向高校与中小学的思政主题促销专题，文创教具、主题图书、研学包一站配齐。</p>
+            </div>
+          </article>
+        </div>
+
+        <button class="carousel-arrow prev" type="button" aria-label="上一张">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>
+        </button>
+        <button class="carousel-arrow next" type="button" aria-label="下一张">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"/></svg>
+        </button>
+        <div class="carousel-dots" role="tablist" aria-label="轮播指示"></div>
+      </div>
+
+      <!-- 快捷入口 -->
+      <div class="quick reveal">
+        <div class="quick-grid">
+          <a class="quick-item" href="showcase.html">
+            <span class="quick-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 14l5-4 4 3 3-2 6 4"/><circle cx="8.5" cy="9" r="1.3"/></svg>
+            </span>
+            <span>
+              <h4>文创展示</h4>
+              <p>六大系列，八十余款在售</p>
+            </span>
+          </a>
+          <a class="quick-item" href="mall.html">
+            <span class="quick-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 7h12l1 13H5L6 7z"/><path d="M9 7V5a3 3 0 016 0v2"/></svg>
+            </span>
+            <span>
+              <h4>红色商城</h4>
+              <p>在线选品，团购可议价</p>
+            </span>
+          </a>
+          <a class="quick-item" href="classroom.html">
+            <span class="quick-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v12H4z"/><path d="M10 9l5 2.5-5 2.5V9z"/></svg>
+            </span>
+            <span>
+              <h4>红色课堂</h4>
+              <p>影像音频，教案可下载</p>
+            </span>
+          </a>
+          <a class="quick-item" href="contact.html">
+            <span class="quick-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 11-3.2-6.4"/><path d="M21 4v5h-5"/></svg>
+            </span>
+            <span>
+              <h4>预约合作</h4>
+              <p>展陈、研学、定制开发</p>
+            </span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 核心业务区 ============ -->
+  <section class="section">
+    <div class="container">
+      <div class="biz-head reveal">
+        <div class="section-head">
+          <span class="eyebrow">Core Business</span>
+          <h2>三大核心业务</h2>
+          <p>红色文创展示、红色文化商城、思政主题促销，三个板块互相衔接：展示页讲清来龙去脉，商城负责成交，专题页做集中转化。</p>
+          <div class="rule"></div>
+        </div>
+        <a class="btn btn-ghost" href="showcase.html">查看全部系列</a>
+      </div>
+
+      <div class="biz-grid reveal">
+        <article class="biz-card">
+          <img src="images/zunyi-site.jpg" alt="遵义会议会址建筑外观">
+          <div class="biz-body">
+            <span class="tag">核心业务 01</span>
+            <h3>红色文创展示</h3>
+            <p>按「地标建筑、革命文物、红色故事、非遗技艺、时代楷模、数字藏品」六条线整理产品，每件都附历史出处与设计说明。</p>
+            <a class="btn" href="showcase.html">进入展示页</a>
+          </div>
+        </article>
+
+        <div class="biz-side">
+          <article class="biz-card">
+            <img src="images/product-teaset.jpg" alt="红色主题陶瓷茶具">
+            <div class="biz-body">
+              <span class="tag">核心业务 02</span>
+              <h3>红色文化商城</h3>
+              <p>八款主推单品，支持分类筛选、关键词检索与购物车结算。</p>
+              <a class="btn btn-sm" href="mall.html">逛逛商城</a>
+            </div>
+          </article>
+
+          <article class="biz-card">
+            <img src="images/banner-hero.jpg" alt="红色主题促销专题视觉">
+            <div class="biz-body">
+              <span class="tag">核心业务 03</span>
+              <h3>思政主题促销专题</h3>
+              <p>限时套装、满减券与校园团购方案，附活动规则说明。</p>
+              <a class="btn btn-sm" href="promo.html">查看专题</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 功能介绍区 ============ -->
+  <section class="section section-alt">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Features</span>
+        <h2>平台能做什么</h2>
+        <p>不做花架子，功能都对着真实使用场景设计：展馆要陈列，学校要上课，采购要下单。</p>
+        <div class="rule"></div>
+      </div>
+
+      <div class="feature-grid reveal">
+        <div class="feature-box">
+          <div class="feature">
+            <span class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19h16"/><path d="M6 16V8l6-4 6 4v8"/><path d="M10 19v-5h4v5"/></svg>
+            </span>
+            <div>
+              <h4>文创产品数字化建档</h4>
+              <p>每件产品建立数字档案：历史出处、设计说明、规格材质、适用场景，扫码即可查看。</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="feature-box">
+          <div class="feature">
+            <span class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16v12H4z"/><path d="M4 10h16"/><path d="M8 15h6"/></svg>
+            </span>
+            <div>
+              <h4>多端自适应浏览</h4>
+              <p>同一套页面适配电脑、平板与手机。展馆触摸屏、学校机房、学生手机都能正常打开。</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="feature-box">
+          <div class="feature">
+            <span class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H4z"/><path d="M8 21h8"/><path d="M12 16v5"/><path d="M10 8.5l4 2-4 2v-4z"/></svg>
+            </span>
+            <div>
+              <h4>音视频资源在线播放</h4>
+              <p>历史影像、主题歌曲、讲解音频直接在线播放，不依赖外链，断网也能用。</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="feature-box">
+          <div class="feature">
+            <span class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 20h18"/><path d="M6 20V10"/><path d="M11 20V5"/><path d="M16 20v-7"/></svg>
+            </span>
+            <div>
+              <h4>销售与访问数据看板</h4>
+              <p>品类占比、区域销量、访问趋势用图表呈现，采购决策有据可依。</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="feature-box">
+          <div class="feature">
+            <span class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 4v6c0 4-3.4 7.3-8 8-4.6-.7-8-4-8-8V7l8-4z"/><path d="M9 12l2 2 4-4"/></svg>
+            </span>
+            <div>
+              <h4>内容合规与版权标注</h4>
+              <p>全部素材标注来源与授权方式，红色历史表述依据公开党史资料核对。</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="feature-box">
+          <div class="feature">
+            <span class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2"/><rect x="9" y="3" width="6" height="4" rx="1"/><path d="M9 12h6M9 16h4"/></svg>
+            </span>
+            <div>
+              <h4>合作与定制在线申请</h4>
+              <p>展陈设计、研学活动、定制开发三类需求在线提交，三个工作日内响应。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 数据展示区 ============ -->
+  <section class="section data-band">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Data</span>
+        <h2>数说红色文创</h2>
+        <p>平台运行一年的公开数据。数字不追求好看，只反映真实经营情况。</p>
+        <div class="rule"></div>
+      </div>
+
+      <div class="stats stats-dark reveal">
+        <div class="stat">
+          <div class="num"><span data-countup="86">86</span><span class="unit">款</span></div>
+          <div class="stat-label">在售文创单品</div>
+        </div>
+        <div class="stat">
+          <div class="num"><span data-countup="128">128</span><span class="unit">所</span></div>
+          <div class="stat-label">合作学校与展馆</div>
+        </div>
+        <div class="stat">
+          <div class="num"><span data-countup="4.6" data-decimals="1">4.6</span><span class="unit">万人次</span></div>
+          <div class="stat-label">年度页面访问</div>
+        </div>
+        <div class="stat">
+          <div class="num"><span data-countup="96.2" data-decimals="1">96.2</span><span class="unit">%</span></div>
+          <div class="stat-label">订单按期交付率</div>
+        </div>
+      </div>
+
+      <div class="data-charts reveal">
+        <div class="chart-box">
+          <h4>近六个月访问量走势</h4>
+          <p class="chart-sub">单位：万人次 · 数据口径为平台页面访问统计</p>
+          <div class="bar-chart" role="img" aria-label="近六个月访问量柱状图，7月2.9万人次，逐月上升至12月4.6万人次">
+            <div class="bar-col"><span class="bar-val">2.9</span><span class="bar-fill" data-h="63"></span><span class="bar-lab">7月</span></div>
+            <div class="bar-col"><span class="bar-val">3.2</span><span class="bar-fill" data-h="70"></span><span class="bar-lab">8月</span></div>
+            <div class="bar-col"><span class="bar-val">3.4</span><span class="bar-fill" data-h="74"></span><span class="bar-lab">9月</span></div>
+            <div class="bar-col"><span class="bar-val">3.9</span><span class="bar-fill" data-h="85"></span><span class="bar-lab">10月</span></div>
+            <div class="bar-col"><span class="bar-val">4.2</span><span class="bar-fill" data-h="91"></span><span class="bar-lab">11月</span></div>
+            <div class="bar-col"><span class="bar-val">4.6</span><span class="bar-fill" data-h="100"></span><span class="bar-lab">12月</span></div>
+          </div>
+        </div>
+
+        <div class="chart-box">
+          <h4>文创品类销售占比</h4>
+          <p class="chart-sub">按年度销售额统计</p>
+          <div class="donut-wrap">
+            <div class="donut-holder">
+              <div class="donut" data-pct="38" style="--col:var(--red-600)"></div>
+              <span class="donut-center">38%</span>
+            </div>
+            <ul class="legend">
+              <li><span class="dot" style="background:var(--red-600)"></span>地标建筑<span class="pct">38%</span></li>
+              <li><span class="dot" style="background:var(--gold-500)"></span>革命文物<span class="pct">27%</span></li>
+              <li><span class="dot" style="background:var(--red-500)"></span>红色故事<span class="pct">19%</span></li>
+              <li><span class="dot" style="background:var(--paper-300)"></span>其他品类<span class="pct">16%</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="data-foot reveal">
+        <a class="btn btn-ghost btn-lg" href="data.html">查看完整数据报告</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 案例展示区 ============ -->
+  <section class="section">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Stories</span>
+        <h2>红色地标与文创故事</h2>
+        <p>每件文创背后都有一处真实地标。我们把地标拍下来、写下来，再做成产品。</p>
+        <div class="rule"></div>
+      </div>
+
+      <div class="story-grid reveal">
+        <article class="story-main card">
+          <div class="card-media">
+            <img src="images/xibaipo-hall.jpg" alt="西柏坡纪念馆建筑外观">
+          </div>
+          <div class="card-body">
+            <div class="meta-row" style="margin-bottom:12px">
+              <span class="tag">地标故事</span>
+              <span>河北 · 平山</span>
+              <span>1948—1949</span>
+            </div>
+            <h3>西柏坡：最后一站，也是新起点</h3>
+            <p>1948 年 5 月，中共中央机关迁到西柏坡。在这里，党指挥了三大战役，召开了七届二中全会。新中国从这里走来——这句话说的就是西柏坡。</p>
+            <p>我们的「西柏坡」系列文创，取意于七届二中全会会址的拱窗造型，做成了一款夜灯。灯亮起来的时候，窗格里的光和当年的煤油灯有几分相似。</p>
+            <div class="card-foot">
+              <a class="card-link" href="showcase.html">查看该系列
+                <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </a>
+              <span class="num" style="font-size:13px;color:var(--ink-300)">系列编号 XC-04</span>
+            </div>
+          </div>
+        </article>
+
+        <div class="story-list">
+          <a class="story-row" href="showcase.html">
+            <img src="images/jinggangshan-museum.jpg" alt="井冈山革命博物馆">
+            <div>
+              <h4>井冈山：星星之火从这里点燃</h4>
+              <p>1927 年秋收起义后，毛泽东率部上井冈山，创建了第一个农村革命根据地。</p>
+            </div>
+          </a>
+          <a class="story-row" href="showcase.html">
+            <img src="images/long-march-start.jpg" alt="于都长征第一渡口">
+            <div>
+              <h4>于都：长征第一渡</h4>
+              <p>1934 年 10 月，中央红军主力在此集结渡河，开始了二万五千里长征。</p>
+            </div>
+          </a>
+          <a class="story-row" href="showcase.html">
+            <img src="images/lugou-bridge.jpg" alt="卢沟桥石狮">
+            <div>
+              <h4>卢沟桥：石狮见证的岁月</h4>
+              <p>1937 年 7 月 7 日，卢沟桥事变爆发，全民族抗战由此开始。</p>
+            </div>
+          </a>
+          <a class="story-row" href="showcase.html">
+            <img src="images/liupanshan-square.jpg" alt="六盘山红军长征纪念馆广场">
+            <div>
+              <h4>六盘山：红军翻越的最后一座山</h4>
+              <p>1935 年 10 月，中央红军翻越六盘山，长征即将胜利结束。</p>
+            </div>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 订阅 / 合作区 ============ -->
+  <section class="section-tight cta-band">
+    <div class="container">
+      <div class="cta-inner reveal">
+        <div>
+          <h2>想了解红色文创怎么做？</h2>
+          <p>留下邮箱，我们把《红色文创信息化方案手册》发给你，含展陈案例、研学课程表与采购清单。</p>
+        </div>
+        <form class="cta-form" data-validate data-success="已发送，方案手册会发到你的邮箱，请注意查收。" novalidate>
+          <label class="sr-only" for="subEmail">邮箱地址</label>
+          <input type="email" id="subEmail" name="email" data-rule="email" placeholder="填写邮箱，接收方案手册" autocomplete="email">
+          <button class="btn btn-primary" type="submit">获取手册</button>
+          <div class="form-result" role="status" style="grid-column:1/-1"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============ 底部版权 ============ -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="brand">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg" focusable="false">
+              <defs>
+                <linearGradient id="bmR-f" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0" stop-color="#C95543"/>
+                  <stop offset="0.48" stop-color="#B2342E"/>
+                  <stop offset="1" stop-color="#74191F"/>
+                </linearGradient>
+                <linearGradient id="bmG-f" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0" stop-color="#F5E4B5"/>
+                  <stop offset="0.5" stop-color="#D9BC7E"/>
+                  <stop offset="1" stop-color="#A9813C"/>
+                </linearGradient>
+                <linearGradient id="bmP-f" x1="0" y1="0" x2="1" y2="0">
+                  <stop offset="0" stop-color="#9A7A38"/>
+                  <stop offset="0.45" stop-color="#DEBF85"/>
+                  <stop offset="1" stop-color="#AF8A41"/>
+                </linearGradient>
+              </defs>
+              <g class="bm-flag">
+                <path d="M9 9.6C14.5 12.4 19.5 6.4 26.5 8c5 1.2 9.5 4 15.1 2.2L34.8 19.6l7.8 9.8c-6.6.2-11 4.8-17.2 2.6-6.2-2.2-11.2.6-16.4-1.6z" fill="url(#bmR-f)"/>
+                <path d="M23.6 12.8l1.79 4.13 4.49.43-3.38 2.98.98 4.4-3.88-2.29-3.88 2.29.98-4.4-3.38-2.98 4.49-.43z" fill="url(#bmG-f)"/>
+              </g>
+              <rect x="6.4" y="7.4" width="2.8" height="36.2" rx="1.4" fill="url(#bmP-f)"/>
+              <circle cx="7.8" cy="6.3" r="2.5" fill="url(#bmG-f)"/>
+            </svg>
+          </span>
+          <span class="brand-text">
+            <span class="brand-name">红创云</span>
+            <span class="brand-sub">红色文创信息化服务平台</span>
+          </span>
+        </div>
+        <p>面向展馆、学校与企事业单位的红色文创信息化解决方案，提供产品展示、在线商城、思政专题与数字资源服务。</p>
+      </div>
+
+      <div class="footer-col">
+        <h4>平台板块</h4>
+        <ul>
+          <li><a href="showcase.html">文创展示</a></li>
+          <li><a href="mall.html">红色商城</a></li>
+          <li><a href="promo.html">思政专题</a></li>
+          <li><a href="classroom.html">红色课堂</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>服务支持</h4>
+        <ul>
+          <li><a href="data.html">数说文创</a></li>
+          <li><a href="about.html">关于我们</a></li>
+          <li><a href="contact.html">预约合作</a></li>
+          <li><a href="about.html#sources">素材来源</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>联系方式</h4>
+        <ul class="footer-contact">
+          <li>地址：河北省石家庄市学府路 16 号</li>
+          <li>电话：0311-8860-2026</li>
+          <li>邮箱：service@hongchuang.cn</li>
+          <li>工作时间：周一至周五 9:00–17:30</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>© 2026 红创云 · 红色文创信息化服务平台　保留所有权利</span>
+      <span class="footer-credit">本站历史影像与图片素材来自维基共享资源（Wikimedia Commons），采用公有领域或知识共享授权，详见「素材来源」。</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" type="button" aria-label="返回顶部">
+  <svg viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+</button>
+
+<script src="js/main.js"></script>
+</body>
+</html>

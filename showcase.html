@@ -1,0 +1,726 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="红色文创展示页：按地标建筑、革命文物、红色故事、非遗技艺、时代楷模、数字藏品六条线展示红色文创产品。">
+  <title>文创展示 · 红创云</title>
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/layout.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav">
+    <a href="index.html" class="brand" aria-label="红创云首页">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg" focusable="false">
+          <defs>
+            <linearGradient id="bmR-h" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#C95543"/>
+              <stop offset="0.48" stop-color="#B2342E"/>
+              <stop offset="1" stop-color="#74191F"/>
+            </linearGradient>
+            <linearGradient id="bmG-h" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#F5E4B5"/>
+              <stop offset="0.5" stop-color="#D9BC7E"/>
+              <stop offset="1" stop-color="#A9813C"/>
+            </linearGradient>
+            <linearGradient id="bmP-h" x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0" stop-color="#9A7A38"/>
+              <stop offset="0.45" stop-color="#DEBF85"/>
+              <stop offset="1" stop-color="#AF8A41"/>
+            </linearGradient>
+          </defs>
+          <g class="bm-flag">
+            <path d="M9 9.6C14.5 12.4 19.5 6.4 26.5 8c5 1.2 9.5 4 15.1 2.2L34.8 19.6l7.8 9.8c-6.6.2-11 4.8-17.2 2.6-6.2-2.2-11.2.6-16.4-1.6z" fill="url(#bmR-h)"/>
+            <path d="M23.6 12.8l1.79 4.13 4.49.43-3.38 2.98.98 4.4-3.88-2.29-3.88 2.29.98-4.4-3.38-2.98 4.49-.43z" fill="url(#bmG-h)"/>
+          </g>
+          <rect x="6.4" y="7.4" width="2.8" height="36.2" rx="1.4" fill="url(#bmP-h)"/>
+          <circle cx="7.8" cy="6.3" r="2.5" fill="url(#bmG-h)"/>
+        </svg>
+      </span>
+      <span class="brand-text">
+        <span class="brand-name">红创云</span>
+        <span class="brand-sub">RED CULTURE · 红色文创信息化</span>
+      </span>
+    </a>
+    <button class="nav-toggle" type="button" aria-label="打开菜单" aria-expanded="false" aria-controls="navMenu">
+      <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    <nav class="nav-menu" id="navMenu" aria-label="主导航">
+      <a class="nav-link" href="index.html">首页</a>
+      <a class="nav-link" href="showcase.html">文创展示</a>
+      <a class="nav-link" href="mall.html">红色商城</a>
+      <a class="nav-link" href="promo.html">思政专题</a>
+      <a class="nav-link" href="classroom.html">红色课堂</a>
+      <a class="nav-link" href="data.html">数说文创</a>
+      <a class="nav-link" href="about.html">关于我们</a>
+      <a class="nav-cta" href="contact.html">预约合作</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <section class="page-hero">
+    <div class="container">
+      <span class="eyebrow">SHOWCASE · 文创展示</span>
+      <h1>红色文创展示</h1>
+      <p class="lead">六条产品线，八十六款在售单品。每件产品都标注历史出处与设计说明，看得懂来历，才谈得上喜欢。</p>
+    </div>
+  </section>
+
+  <div class="container">
+    <nav class="crumb" aria-label="面包屑">
+      <a href="index.html">首页</a>
+      <span class="sep">/</span>
+      <span>文创展示</span>
+    </nav>
+  </div>
+
+  <!-- 系列总览 -->
+  <section class="section-tight">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Series</span>
+        <h2>六条产品线</h2>
+        <p>按「讲什么」分类，而不是按材质分类。选一条线看下去，能把一段历史读完整。</p>
+        <div class="rule"></div>
+      </div>
+
+      <div class="deck reveal" id="productLines" data-deck aria-label="六条产品线">
+        <article class="card deck-card" style="--i:0">
+          <div class="deck-inner">
+            <div class="deck-face deck-front">
+              <div class="card-media ratio-4x3">
+                <span class="card-badge">系列 01</span>
+                <img src="images/product-lamp.jpg" alt="延安窑洞窗格造型夜灯">
+              </div>
+              <div class="card-body">
+                <h3>地标建筑</h3>
+                <p>延安宝塔山、遵义会议会址、西柏坡七届二中全会会址、南湖红船，把建筑造型做成夜灯、摆件与书签。</p>
+                <div class="card-foot">
+                  <span class="meta-row">24 款</span>
+                  <a class="card-link" href="#landmark">查看
+                    <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+                  </a>
+                </div>
+              </div>
+            </div>
+            <div class="deck-face deck-back" aria-hidden="true">
+              <span class="deck-back-no">系列 01</span>
+              <h3>地标建筑</h3>
+              <p class="deck-back-slogan">把建筑带走，把故事留下。</p>
+              <ul class="deck-back-list">
+                <li><span>代表单品</span>宝塔山黄铜书签 · 会址拱窗夜灯 · 红船桌面摆件</li>
+                <li><span>适用场景</span>展馆文创店 · 研学纪念 · 党建礼盒定制</li>
+                <li><span>系列档案</span>24 款，取自 6 个地标建筑原型</li>
+              </ul>
+              <span class="deck-back-hint">点击翻回正面</span>
+            </div>
+          </div>
+          <button class="deck-flip" type="button" aria-label="翻转查看「地标建筑」系列背面介绍" aria-pressed="false"><span aria-hidden="true">点按翻转</span></button>
+        </article>
+
+        <article class="card deck-card" style="--i:1">
+          <div class="deck-inner">
+            <div class="deck-face deck-front">
+              <div class="card-media ratio-4x3">
+                <span class="card-badge">系列 02</span>
+                <img src="images/product-badge.jpg" alt="红色主题纪念徽章">
+              </div>
+              <div class="card-body">
+                <h3>革命文物</h3>
+                <p>以馆藏文物为原型做等比缩小复刻：军号、搪瓷缸、煤油灯、草鞋，每件附文物原图对照。</p>
+                <div class="card-foot">
+                  <span class="meta-row">18 款</span>
+                  <a class="card-link" href="#relic">查看
+                    <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+                  </a>
+                </div>
+              </div>
+            </div>
+            <div class="deck-face deck-back" aria-hidden="true">
+              <span class="deck-back-no">系列 02</span>
+              <h3>革命文物</h3>
+              <p class="deck-back-slogan">让文物从展柜，走进日常。</p>
+              <ul class="deck-back-list">
+                <li><span>代表单品</span>军号复刻摆件 · 搪瓷缸 · 煤油灯</li>
+                <li><span>适用场景</span>党史学习 · 主题展陈 · 收藏纪念</li>
+                <li><span>系列档案</span>18 款，均附馆藏文物原图对照</li>
+              </ul>
+              <span class="deck-back-hint">点击翻回正面</span>
+            </div>
+          </div>
+          <button class="deck-flip" type="button" aria-label="翻转查看「革命文物」系列背面介绍" aria-pressed="false"><span aria-hidden="true">点按翻转</span></button>
+        </article>
+
+        <article class="card deck-card" style="--i:2">
+          <div class="deck-inner">
+            <div class="deck-face deck-front">
+              <div class="card-media ratio-4x3">
+                <span class="card-badge">系列 03</span>
+                <img src="images/product-notebook.jpg" alt="红色主题硬壳笔记本">
+              </div>
+              <div class="card-body">
+                <h3>红色故事</h3>
+                <p>长征、井冈山、西柏坡等主题手账与绘本，内页有时间轴、地图与人物小传，适合研学使用。</p>
+                <div class="card-foot">
+                  <span class="meta-row">16 款</span>
+                  <a class="card-link" href="#story">查看
+                    <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+                  </a>
+                </div>
+              </div>
+            </div>
+            <div class="deck-face deck-back" aria-hidden="true">
+              <span class="deck-back-no">系列 03</span>
+              <h3>红色故事</h3>
+              <p class="deck-back-slogan">一页一页，把历史读成故事。</p>
+              <ul class="deck-back-list">
+                <li><span>代表单品</span>长征主题手账 · 井冈山绘本 · 人物小传卡</li>
+                <li><span>适用场景</span>中小学研学 · 亲子共读 · 课堂教具</li>
+                <li><span>系列档案</span>16 款，内页含时间轴与行军地图</li>
+              </ul>
+              <span class="deck-back-hint">点击翻回正面</span>
+            </div>
+          </div>
+          <button class="deck-flip" type="button" aria-label="翻转查看「红色故事」系列背面介绍" aria-pressed="false"><span aria-hidden="true">点按翻转</span></button>
+        </article>
+
+        <article class="card deck-card" style="--i:3">
+          <div class="deck-inner">
+            <div class="deck-face deck-front">
+              <div class="card-media ratio-4x3">
+                <span class="card-badge">系列 04</span>
+                <img src="images/product-scarf.jpg" alt="红色主题真丝方巾">
+              </div>
+              <div class="card-body">
+                <h3>非遗技艺</h3>
+                <p>请老手艺人按传统工艺制作：剪纸、刺绣、陶瓷、竹编，红色题材与传统工艺结合。</p>
+                <div class="card-foot">
+                  <span class="meta-row">12 款</span>
+                  <a class="card-link" href="#craft">查看
+                    <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+                  </a>
+                </div>
+              </div>
+            </div>
+            <div class="deck-face deck-back" aria-hidden="true">
+              <span class="deck-back-no">系列 04</span>
+              <h3>非遗技艺</h3>
+              <p class="deck-back-slogan">老手艺，讲新故事。</p>
+              <ul class="deck-back-list">
+                <li><span>代表单品</span>真丝方巾 · 剪纸灯 · 竹编茶席</li>
+                <li><span>适用场景</span>外事礼品 · 文化雅集 · 节庆伴手礼</li>
+                <li><span>系列档案</span>12 款，覆盖剪纸、刺绣、陶瓷、竹编四类工艺</li>
+              </ul>
+              <span class="deck-back-hint">点击翻回正面</span>
+            </div>
+          </div>
+          <button class="deck-flip" type="button" aria-label="翻转查看「非遗技艺」系列背面介绍" aria-pressed="false"><span aria-hidden="true">点按翻转</span></button>
+        </article>
+
+        <article class="card deck-card" style="--i:4">
+          <div class="deck-inner">
+            <div class="deck-face deck-front">
+              <div class="card-media ratio-4x3">
+                <span class="card-badge">系列 05</span>
+                <img src="images/product-ornament.jpg" alt="红旗造型桌面摆件">
+              </div>
+              <div class="card-body">
+                <h3>时代楷模</h3>
+                <p>围绕各条战线的先进人物做主题产品：两弹一星元勋、航天员、脱贫攻坚一线干部。</p>
+                <div class="card-foot">
+                  <span class="meta-row">10 款</span>
+                  <a class="card-link" href="#model">查看
+                    <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+                  </a>
+                </div>
+              </div>
+            </div>
+            <div class="deck-face deck-back" aria-hidden="true">
+              <span class="deck-back-no">系列 05</span>
+              <h3>时代楷模</h3>
+              <p class="deck-back-slogan">把榜样的名字，带回桌面。</p>
+              <ul class="deck-back-list">
+                <li><span>代表单品</span>红旗摆件 · 楷模徽章 · 航天主题本册</li>
+                <li><span>适用场景</span>党建表彰 · 企业团建 · 校园宣讲</li>
+                <li><span>系列档案</span>10 款，覆盖科技、航天、基层等六条战线</li>
+              </ul>
+              <span class="deck-back-hint">点击翻回正面</span>
+            </div>
+          </div>
+          <button class="deck-flip" type="button" aria-label="翻转查看「时代楷模」系列背面介绍" aria-pressed="false"><span aria-hidden="true">点按翻转</span></button>
+        </article>
+
+        <article class="card deck-card" style="--i:5">
+          <div class="deck-inner">
+            <div class="deck-face deck-front">
+              <div class="card-media ratio-4x3">
+                <span class="card-badge">系列 06</span>
+                <img src="images/product-bookmark.jpg" alt="黄铜镂空书签套装">
+              </div>
+              <div class="card-body">
+                <h3>数字藏品</h3>
+                <p>实体文创配套的数字档案：扫码看 3D 模型、听讲解音频、读文物背景，线上线下同步。</p>
+                <div class="card-foot">
+                  <span class="meta-row">6 款</span>
+                  <a class="card-link" href="#digital">查看
+                    <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+                  </a>
+                </div>
+              </div>
+            </div>
+            <div class="deck-face deck-back" aria-hidden="true">
+              <span class="deck-back-no">系列 06</span>
+              <h3>数字藏品</h3>
+              <p class="deck-back-slogan">扫码即看，让藏品可听可读。</p>
+              <ul class="deck-back-list">
+                <li><span>代表单品</span>AR 书签 · 扫码听讲解卡 · 3D 文物模型</li>
+                <li><span>适用场景</span>线上展厅 · 云上研学 · 数字档案</li>
+                <li><span>系列档案</span>6 款，实体文创与数字内容一一对应</li>
+              </ul>
+              <span class="deck-back-hint">点击翻回正面</span>
+            </div>
+          </div>
+          <button class="deck-flip" type="button" aria-label="翻转查看「数字藏品」系列背面介绍" aria-pressed="false"><span aria-hidden="true">点按翻转</span></button>
+        </article>
+      </div>
+
+      <div class="deck-bar reveal">
+        <button class="btn btn-ghost deck-toggle" type="button" data-deck-toggle aria-expanded="false" aria-controls="productLines">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+          <span>展开全部六条产品线</span>
+        </button>
+        <p class="deck-hint">展开后悬停可放大任意一张卡片，点击卡片翻转查看系列背面档案。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 重点系列详解：侧栏导航 + 内容 -->
+  <section class="section section-alt">
+    <div class="container">
+      <div class="showcase-layout">
+
+        <nav class="side-nav" aria-label="系列导航">
+          <h4>系列导航</h4>
+          <a href="#landmark" class="is-active">地标建筑<span class="num">24</span></a>
+          <a href="#relic">革命文物<span class="num">18</span></a>
+          <a href="#story">红色故事<span class="num">16</span></a>
+          <a href="#craft">非遗技艺<span class="num">12</span></a>
+          <a href="#model">时代楷模<span class="num">10</span></a>
+          <a href="#digital">数字藏品<span class="num">6</span></a>
+        </nav>
+
+        <div>
+          <!-- 地标建筑 -->
+          <article id="landmark" class="split reveal" style="margin-bottom:var(--sp-8)">
+            <div class="split-media">
+              <img src="images/yanan-museum.jpg" alt="延安革命纪念馆正门">
+            </div>
+            <div class="split-text">
+              <span class="tag">系列 01 · 地标建筑</span>
+              <h3 style="margin-top:12px">把建筑带走，把故事留下</h3>
+              <p>地标建筑系列是销量最高的一条线。原因很简单：参观完纪念馆的人，总想带点什么回去，而建筑是最直接的记号。</p>
+              <p>延安宝塔山做成黄铜书签，遵义会议会址的拱廊做成桌面摆件，西柏坡七届二中全会会址的拱窗做成夜灯。造型取自建筑立面，不是随手画个符号。</p>
+              <ul class="split-points">
+                <li>每件附建筑实景照片与历史说明卡</li>
+                <li>尺寸控制在 12 厘米以内，方便携带</li>
+                <li>礼盒装可定制单位标识，适合党建活动发放</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- 革命文物 -->
+          <article id="relic" class="split reverse reveal" style="margin-bottom:var(--sp-8)">
+            <div class="split-media">
+              <img src="images/sichuan-longmarch-exhibit.jpg" alt="红军长征在四川纪念馆展厅">
+            </div>            <div class="split-text">
+              <span class="tag">系列 02 · 革命文物</span>
+              <h3 style="margin-top:12px">文物复刻，让细节说话</h3>
+              <p>长征途中留下的军号、搪瓷缸、马灯，现在都在纪念馆展柜里。我们按展品做了等比缩小的复刻品。</p>
+              <p>复刻不是仿旧做旧，是把器物的形制、比例、质感还原出来，再附一张卡片说明它当年被谁用过、在什么场景下出现。</p>
+              <ul class="split-points">
+                <li>与三家纪念馆合作，文物原型有据可查</li>
+                <li>附文物原图对照卡与讲解二维码</li>
+                <li>教学套装含 8 件，适合课堂实物展示</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- 红色故事 -->
+          <article id="story" class="split reveal" style="margin-bottom:var(--sp-8)">
+            <div class="split-media">
+              <img src="images/long-march-start.jpg" alt="于都长征第一渡口">
+            </div>
+            <div class="split-text">
+              <span class="tag">系列 03 · 红色故事</span>
+              <h3 style="margin-top:12px">书里的时间轴，比讲解词更好记</h3>
+              <p>红色故事系列以手账、绘本、地图册为主。长征主题手账里印着完整的行军路线图，每个关键节点都有一页图文。</p>
+              <p>研学带队老师说，学生拿到手账会主动去对照展板找地点，比单纯听讲解记得牢。这是我们做这条线的初衷。</p>
+              <ul class="split-points">
+                <li>内页含时间轴、路线图与人物小传</li>
+                <li>配套教师用书与课堂活动设计</li>
+                <li>空白页留足，方便学生写研学笔记</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- 非遗技艺 -->
+          <article id="craft" class="split reverse reveal" style="margin-bottom:var(--sp-8)">
+            <div class="split-media">
+              <img src="images/product-teaset.jpg" alt="红色主题陶瓷茶具">
+            </div>
+            <div class="split-text">
+              <span class="tag">系列 04 · 非遗技艺</span>
+              <h3 style="margin-top:12px">老手艺做新题材</h3>
+              <p>非遗系列请了六位手艺人，按各自擅长的工艺做红色题材：剪纸、刺绣、陶瓷、竹编、木雕、织锦。</p>
+              <p>做的时候有个原则——不为了红色而改工艺。剪纸艺人照旧用他的刀法，只是图案换成了宝塔山；陶瓷师傅照旧拉坯，釉色换成中国红。</p>
+              <ul class="split-points">
+                <li>手艺人署名标注，每件作品可追溯</li>
+                <li>部分品类为手工制作，产量有限</li>
+                <li>支持非遗工坊定制，收益按约定比例返还</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- 时代楷模 -->
+          <article id="model" class="split reveal" style="margin-bottom:var(--sp-8)">
+            <div class="split-media">
+              <img src="images/product-ornament.jpg" alt="红旗造型桌面摆件">
+            </div>
+            <div class="split-text">
+              <span class="tag">系列 05 · 时代楷模</span>
+              <h3 style="margin-top:12px">把名字和事迹一起留下</h3>
+              <p>这条线做的是人。两弹一星元勋、航天员、脱贫攻坚一线干部、扎根乡村的教师，每款产品对应一位或一组人物。</p>
+              <p>设计上刻意避开了肖像——用人物用过的物件、工作的场景、说过的话来做载体。这既是尊重，也给设计留了余地。</p>
+              <ul class="split-points">
+                <li>不含人物肖像，用物件与场景叙事</li>
+                <li>附人物小传与主要事迹时间线</li>
+                <li>适合主题班会和党团日活动使用</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- 数字藏品 -->
+          <article id="digital" class="split reverse reveal">
+            <div class="split-media">
+              <img src="images/product-bookmark.jpg" alt="黄铜镂空书签套装">
+            </div>
+            <div class="split-text">
+              <span class="tag">系列 06 · 数字藏品</span>
+              <h3 style="margin-top:12px">扫一下，产品自己会讲</h3>
+              <p>数字藏品不是卖图片，是给实体产品配的数字档案。书签扫一下，能看 3D 模型、听一段讲解、读文物背景。</p>
+              <p>这解决了文创的一个老问题：东西买回去，讲不出来。数字档案把讲解随时带在身边。</p>
+              <ul class="split-points">
+                <li>3D 模型可旋转查看，支持放大细节</li>
+                <li>讲解音频由专业讲解员录制</li>
+                <li>内容持续更新，一次购买长期可用</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 制作流程 -->
+  <!-- 实景取材 -->
+  <section class="section">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Fieldwork</span>
+        <h2>实景取材</h2>
+        <p>设计前先到现场拍。照片不是配图，是造型依据——建筑的檐口、窗格、台阶，都从这些照片里来。</p>
+        <div class="rule"></div>
+      </div>
+
+      <div class="grid grid-4 reveal">
+        <figure class="card">
+          <div class="card-media ratio-4x3">
+            <img src="images/yanan-city.jpg" alt="从宝塔山俯瞰延安城" loading="lazy">
+          </div>
+          <figcaption class="card-body" style="padding:var(--sp-4)">
+            <h3 style="font-size:var(--fs-base)">宝塔山俯瞰延安城</h3>
+            <p style="margin:0">延安城区的整体格局，用于地标系列的空间构图。</p>
+          </figcaption>
+        </figure>
+
+        <figure class="card">
+          <div class="card-media ratio-4x3">
+            <img src="images/xiangjiang-hall.jpg" alt="湘江战役纪念馆" loading="lazy">
+          </div>
+          <figcaption class="card-body" style="padding:var(--sp-4)">
+            <h3 style="font-size:var(--fs-base)">湘江战役纪念馆</h3>
+            <p style="margin:0">长征途中最惨烈的一役，展陈方式值得借鉴。</p>
+          </figcaption>
+        </figure>
+
+        <figure class="card">
+          <div class="card-media ratio-4x3">
+            <img src="images/yanan-museum.jpg" alt="延安革命纪念馆正门" loading="lazy">
+          </div>
+          <figcaption class="card-body" style="padding:var(--sp-4)">
+            <h3 style="font-size:var(--fs-base)">延安革命纪念馆</h3>
+            <p style="margin:0">建筑立面的比例与线条，是夜灯造型的直接来源。</p>
+          </figcaption>
+        </figure>
+
+        <figure class="card">
+          <div class="card-media ratio-4x3">
+            <img src="images/liupanshan-square.jpg" alt="六盘山红军长征纪念馆广场" loading="lazy">
+          </div>
+          <figcaption class="card-body" style="padding:var(--sp-4)">
+            <h3 style="font-size:var(--fs-base)">六盘山纪念馆广场</h3>
+            <p style="margin:0">长征翻越的最后一座山，纪念碑造型取自此处。</p>
+          </figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 制作流程 -->
+  <section class="section">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Process</span>
+        <h2>一件文创是怎么做出来的</h2>
+        <p>从选题到上架，六步走完。每一步都留记录，方便追溯。</p>
+        <div class="rule"></div>
+      </div>
+
+      <div class="grid grid-3 reveal">
+        <div class="feature-box">
+          <div class="feature">
+            <span class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+            </span>
+            <div>
+              <h4>01 · 选题调研</h4>
+              <p>走访纪念馆、查阅公开党史资料，确定题材的历史依据，避开表述不严谨的内容。</p>
+            </div>
+          </div>
+        </div>
+        <div class="feature-box">
+          <div class="feature">
+            <span class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19l7-7 3 3-7 7-3-3z"/><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/><path d="M2 2l7.5 7.5"/></svg>
+            </span>
+            <div>
+              <h4>02 · 概念设计</h4>
+              <p>设计师出三稿方案，说明造型来源与取舍理由，由历史顾问核对后定稿。</p>
+            </div>
+          </div>
+        </div>
+        <div class="feature-box">
+          <div class="feature">
+            <span class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><path d="M14 2v6h6"/></svg>
+            </span>
+            <div>
+              <h4>03 · 打样试制</h4>
+              <p>工厂或手艺人出样品，检查尺寸、材质与工艺，必要时返工两到三次。</p>
+            </div>
+          </div>
+        </div>
+        <div class="feature-box">
+          <div class="feature">
+            <span class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 4v6c0 4-3.4 7.3-8 8-4.6-.7-8-4-8-8V7l8-4z"/><path d="M9 12l2 2 4-4"/></svg>
+            </span>
+            <div>
+              <h4>04 · 内容审核</h4>
+              <p>说明文字、史料引用、图片授权逐项核对，确保表述准确、素材合规。</p>
+            </div>
+          </div>
+        </div>
+        <div class="feature-box">
+          <div class="feature">
+            <span class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 14l5-4 4 3 3-2 6 4"/></svg>
+            </span>
+            <div>
+              <h4>05 · 数字化建档</h4>
+              <p>拍摄产品图、录入规格材质、生成数字档案，扫码即可查看。</p>
+            </div>
+          </div>
+        </div>
+        <div class="feature-box">
+          <div class="feature">
+            <span class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 7h12l1 13H5L6 7z"/><path d="M9 7V5a3 3 0 016 0v2"/></svg>
+            </span>
+            <div>
+              <h4>06 · 上架销售</h4>
+              <p>进入商城与展示页，同步开放团购与定制通道，跟踪销售与反馈。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 常见问题 -->
+  <section class="section section-alt">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">FAQ</span>
+        <h2>常见问题</h2>
+        <div class="rule"></div>
+      </div>
+
+      <div class="accordion reveal" data-accordion="single" style="max-width:820px;margin:0 auto">
+        <div class="acc-item is-open">
+          <button class="acc-trigger" type="button" aria-expanded="true">
+            <span>文创产品可以定制单位标识吗？</span>
+            <span class="acc-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span>
+          </button>
+          <div class="acc-panel" style="max-height:200px">
+            <div class="acc-panel-inner">
+              可以。礼盒装、笔记本封面、徽章背卡都支持印单位标识或活动名称，起订量 50 件起。定制前会出效果图确认，印刷前再确认一次。
+            </div>
+          </div>
+        </div>
+
+        <div class="acc-item">
+          <button class="acc-trigger" type="button" aria-expanded="false">
+            <span>团购和零售价格差多少？</span>
+            <span class="acc-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span>
+          </button>
+          <div class="acc-panel">
+            <div class="acc-panel-inner">
+              100 件起按团购价结算，一般比零售价低 15% 到 25%，具体看品类和工艺复杂度。学校与展馆另有合作价，在「预约合作」页提交需求后会附报价单。
+            </div>
+          </div>
+        </div>
+
+        <div class="acc-item">
+          <button class="acc-trigger" type="button" aria-expanded="false">
+            <span>历史表述有依据吗？会不会说错？</span>
+            <span class="acc-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span>
+          </button>
+          <div class="acc-panel">
+            <div class="acc-panel-inner">
+              所有说明文字依据公开出版的党史资料和纪念馆官方介绍编写，成稿后由历史顾问核对两遍。发现表述有误可随时反馈，我们核实后下架修订。
+            </div>
+          </div>
+        </div>
+
+        <div class="acc-item">
+          <button class="acc-trigger" type="button" aria-expanded="false">
+            <span>非遗系列为什么比同类贵？</span>
+            <span class="acc-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span>
+          </button>
+          <div class="acc-panel">
+            <div class="acc-panel-inner">
+              手工制作工时长，产量有限。以剪纸为例，一件精品需要艺人做三到五天。定价里包含了手艺人的工时费，收益按约定比例返还工坊。
+            </div>
+          </div>
+        </div>
+
+        <div class="acc-item">
+          <button class="acc-trigger" type="button" aria-expanded="false">
+            <span>数字藏品需要下载 App 吗？</span>
+            <span class="acc-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span>
+          </button>
+          <div class="acc-panel">
+            <div class="acc-panel-inner">
+              不需要。扫码直接打开网页，3D 模型和讲解音频都在网页里播放。任何手机浏览器都能看，不占内存。
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div style="text-align:center;margin-top:var(--sp-6)" class="reveal">
+        <a class="btn btn-primary btn-lg" href="mall.html">到商城看看具体产品</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="brand">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg" focusable="false">
+              <defs>
+                <linearGradient id="bmR-f" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0" stop-color="#C95543"/>
+                  <stop offset="0.48" stop-color="#B2342E"/>
+                  <stop offset="1" stop-color="#74191F"/>
+                </linearGradient>
+                <linearGradient id="bmG-f" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0" stop-color="#F5E4B5"/>
+                  <stop offset="0.5" stop-color="#D9BC7E"/>
+                  <stop offset="1" stop-color="#A9813C"/>
+                </linearGradient>
+                <linearGradient id="bmP-f" x1="0" y1="0" x2="1" y2="0">
+                  <stop offset="0" stop-color="#9A7A38"/>
+                  <stop offset="0.45" stop-color="#DEBF85"/>
+                  <stop offset="1" stop-color="#AF8A41"/>
+                </linearGradient>
+              </defs>
+              <g class="bm-flag">
+                <path d="M9 9.6C14.5 12.4 19.5 6.4 26.5 8c5 1.2 9.5 4 15.1 2.2L34.8 19.6l7.8 9.8c-6.6.2-11 4.8-17.2 2.6-6.2-2.2-11.2.6-16.4-1.6z" fill="url(#bmR-f)"/>
+                <path d="M23.6 12.8l1.79 4.13 4.49.43-3.38 2.98.98 4.4-3.88-2.29-3.88 2.29.98-4.4-3.38-2.98 4.49-.43z" fill="url(#bmG-f)"/>
+              </g>
+              <rect x="6.4" y="7.4" width="2.8" height="36.2" rx="1.4" fill="url(#bmP-f)"/>
+              <circle cx="7.8" cy="6.3" r="2.5" fill="url(#bmG-f)"/>
+            </svg>
+          </span>
+          <span class="brand-text">
+            <span class="brand-name">红创云</span>
+            <span class="brand-sub">红色文创信息化服务平台</span>
+          </span>
+        </div>
+        <p>面向展馆、学校与企事业单位的红色文创信息化解决方案，提供产品展示、在线商城、思政专题与数字资源服务。</p>
+      </div>
+      <div class="footer-col">
+        <h4>平台板块</h4>
+        <ul>
+          <li><a href="showcase.html">文创展示</a></li>
+          <li><a href="mall.html">红色商城</a></li>
+          <li><a href="promo.html">思政专题</a></li>
+          <li><a href="classroom.html">红色课堂</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>服务支持</h4>
+        <ul>
+          <li><a href="data.html">数说文创</a></li>
+          <li><a href="about.html">关于我们</a></li>
+          <li><a href="contact.html">预约合作</a></li>
+          <li><a href="about.html#sources">素材来源</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>联系方式</h4>
+        <ul class="footer-contact">
+          <li>地址：河北省石家庄市学府路 16 号</li>
+          <li>电话：0311-8860-2026</li>
+          <li>邮箱：service@hongchuang.cn</li>
+          <li>工作时间：周一至周五 9:00–17:30</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 红创云 · 红色文创信息化服务平台　保留所有权利</span>
+      <span class="footer-credit">本站历史影像与图片素材来自维基共享资源（Wikimedia Commons），采用公有领域或知识共享授权，详见「素材来源」。</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" type="button" aria-label="返回顶部">
+  <svg viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+</button>
+
+<script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="红色文化商城首页：在线选购红色主题文创产品，支持分类筛选、关键词检索、收藏与购物车结算。">
+  <title>红色商城 · 红创云</title>
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/layout.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav">
+    <a href="index.html" class="brand" aria-label="红创云首页">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg" focusable="false">
+          <defs>
+            <linearGradient id="bmR-h" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#C95543"/>
+              <stop offset="0.48" stop-color="#B2342E"/>
+              <stop offset="1" stop-color="#74191F"/>
+            </linearGradient>
+            <linearGradient id="bmG-h" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#F5E4B5"/>
+              <stop offset="0.5" stop-color="#D9BC7E"/>
+              <stop offset="1" stop-color="#A9813C"/>
+            </linearGradient>
+            <linearGradient id="bmP-h" x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0" stop-color="#9A7A38"/>
+              <stop offset="0.45" stop-color="#DEBF85"/>
+              <stop offset="1" stop-color="#AF8A41"/>
+            </linearGradient>
+          </defs>
+          <g class="bm-flag">
+            <path d="M9 9.6C14.5 12.4 19.5 6.4 26.5 8c5 1.2 9.5 4 15.1 2.2L34.8 19.6l7.8 9.8c-6.6.2-11 4.8-17.2 2.6-6.2-2.2-11.2.6-16.4-1.6z" fill="url(#bmR-h)"/>
+            <path d="M23.6 12.8l1.79 4.13 4.49.43-3.38 2.98.98 4.4-3.88-2.29-3.88 2.29.98-4.4-3.38-2.98 4.49-.43z" fill="url(#bmG-h)"/>
+          </g>
+          <rect x="6.4" y="7.4" width="2.8" height="36.2" rx="1.4" fill="url(#bmP-h)"/>
+          <circle cx="7.8" cy="6.3" r="2.5" fill="url(#bmG-h)"/>
+        </svg>
+      </span>
+      <span class="brand-text">
+        <span class="brand-name">红创云</span>
+        <span class="brand-sub">RED CULTURE · 红色文创信息化</span>
+      </span>
+    </a>
+    <button class="nav-toggle" type="button" aria-label="打开菜单" aria-expanded="false" aria-controls="navMenu">
+      <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    <nav class="nav-menu" id="navMenu" aria-label="主导航">
+      <a class="nav-link" href="index.html">首页</a>
+      <a class="nav-link" href="showcase.html">文创展示</a>
+      <a class="nav-link" href="mall.html">红色商城</a>
+      <a class="nav-link" href="promo.html">思政专题</a>
+      <a class="nav-link" href="classroom.html">红色课堂</a>
+      <a class="nav-link" href="data.html">数说文创</a>
+      <a class="nav-link" href="about.html">关于我们</a>
+      <a class="nav-cta" href="contact.html">预约合作</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <section class="page-hero">
+    <div class="container">
+      <span class="eyebrow">MALL · 红色文化商城</span>
+      <h1>红色文化商城</h1>
+      <p class="lead">八款主推单品在线选，团购与定制另有通道。价格透明，规格写清，下单前看得明白。</p>
+    </div>
+  </section>
+
+  <div class="container">
+    <nav class="crumb" aria-label="面包屑">
+      <a href="index.html">首页</a>
+      <span class="sep">/</span>
+      <span>红色商城</span>
+    </nav>
+  </div>
+
+  <section class="section-tight">
+    <div class="container">
+
+      <!-- 商城横幅 -->
+      <div class="mall-banner reveal">
+        <img src="images/banner-products.jpg" alt="红色主题文创产品组合">
+        <div class="mall-banner-body">
+          <span class="tag" style="margin-bottom:12px">学期特惠</span>
+          <h2>红色文创进校园</h2>
+          <p>面向高校与中小学的文创教具、主题图书与研学包，一站配齐。满 300 元减 40，校园团购另有报价。</p>
+          <div style="display:flex;gap:12px;flex-wrap:wrap">
+            <a class="btn btn-primary" href="promo.html">查看专题活动</a>
+            <a class="btn btn-ghost" href="contact.html">申请团购报价</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 分类页签 -->
+      <div class="tabs reveal" id="seriesTabs" role="tablist" aria-label="商品分类"></div>
+
+      <!-- 筛选条 -->
+      <div class="filter-bar reveal">
+        <div class="filter-group">
+          <label for="searchInput">关键词</label>
+          <input type="search" id="searchInput" placeholder="搜索名称或描述">
+        </div>
+        <div class="filter-group">
+          <label for="sortSelect">排序</label>
+          <select id="sortSelect">
+            <option value="default">综合推荐</option>
+            <option value="sold">销量优先</option>
+            <option value="price-asc">价格从低到高</option>
+            <option value="price-desc">价格从高到低</option>
+          </select>
+        </div>
+        <button class="btn btn-sm btn-ghost" type="button" id="filterReset">重置</button>
+        <span class="filter-count num" id="filterCount">共 8 件商品</span>
+      </div>
+
+      <!-- 工具条 -->
+      <div class="mall-toolbar reveal">
+        <p style="margin:0;color:var(--ink-500);font-size:14px">全部产品均附历史出处说明卡，团购 100 件起享团购价。</p>
+        <button class="cart-trigger" type="button" id="cartTrigger" aria-label="打开购物车">
+          <svg viewBox="0 0 24 24" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 7h12l1 13H5L6 7z"/><path d="M9 7V5a3 3 0 016 0v2"/></svg>
+          购物车
+          <span class="cart-badge num" id="cartBadge" style="display:none">0</span>
+        </button>
+      </div>
+
+      <!-- 商品网格 -->
+      <div class="grid grid-4 reveal" id="productGrid" aria-live="polite"></div>
+
+      <!-- 服务承诺 -->
+      <div class="mall-promise reveal">
+        <div class="feature">
+          <span class="feature-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 4v6c0 4-3.4 7.3-8 8-4.6-.7-8-4-8-8V7l8-4z"/><path d="M9 12l2 2 4-4"/></svg>
+          </span>
+          <div><h4>史料核对</h4><p>说明文字经历史顾问核对</p></div>
+        </div>
+        <div class="feature">
+          <span class="feature-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h11v10H3z"/><path d="M14 10h4l3 3v4h-7"/><circle cx="7.5" cy="17.5" r="1.8"/><circle cx="17.5" cy="17.5" r="1.8"/></svg>
+          </span>
+          <div><h4>按期发货</h4><p>现货 48 小时内发出</p></div>
+        </div>
+        <div class="feature">
+          <span class="feature-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-7-4.6-7-10a4 4 0 017-2.6A4 4 0 0119 10c0 5.4-7 10-7 10z"/></svg>
+          </span>
+          <div><h4>七天退换</h4><p>非定制产品支持退换</p></div>
+        </div>
+        <div class="feature">
+          <span class="feature-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2"/><rect x="9" y="3" width="6" height="4" rx="1"/></svg>
+          </span>
+          <div><h4>发票齐全</h4><p>支持单位报销凭证</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 下单表单 -->
+  <section class="section section-alt" id="orderSection">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Order</span>
+        <h2>提交订购意向</h2>
+        <p>填好信息后我们会在一个工作日内联系你，确认规格、数量与发货时间。不需要先付款。</p>
+        <div class="rule"></div>
+      </div>
+
+      <form class="form-card reveal" id="orderForm" data-validate
+            data-success="订购意向已提交，我们会在一个工作日内与你联系确认。"
+            style="max-width:860px;margin:0 auto" novalidate>
+        <input type="hidden" name="items" value="">
+
+        <div class="form-grid">
+          <div class="field">
+            <label for="ofName">联系人姓名<span class="req">*</span></label>
+            <input type="text" id="ofName" name="name" data-rule="name" placeholder="请填真实姓名" autocomplete="name">
+            <span class="err-msg"></span>
+          </div>
+
+          <div class="field">
+            <label for="ofTel">联系电话<span class="req">*</span></label>
+            <input type="tel" id="ofTel" name="tel" data-rule="tel" placeholder="11 位手机号" autocomplete="tel">
+            <span class="err-msg"></span>
+          </div>
+
+          <div class="field">
+            <label for="ofOrg">单位名称<span class="req">*</span></label>
+            <input type="text" id="ofOrg" name="org" data-rule="required" placeholder="学校、展馆或企业全称">
+            <span class="err-msg"></span>
+          </div>
+
+          <div class="field">
+            <label for="ofQty">预计数量<span class="req">*</span></label>
+            <select id="ofQty" name="qty" data-rule="required">
+              <option value="">请选择数量区间</option>
+              <option value="1-49 件">1–49 件（零售）</option>
+              <option value="50-99 件">50–99 件（小批量）</option>
+              <option value="100-499 件">100–499 件（团购价）</option>
+              <option value="500 件以上">500 件以上（大宗采购）</option>
+            </select>
+            <span class="err-msg"></span>
+          </div>
+
+          <div class="field span-2">
+            <span class="label">采购用途<span class="req">*</span></span>
+            <div class="choice-row" role="radiogroup" aria-label="采购用途">
+              <label class="choice"><input type="radio" name="usage" value="党建活动" required>党建活动</label>
+              <label class="choice"><input type="radio" name="usage" value="思政教学">思政教学</label>
+              <label class="choice"><input type="radio" name="usage" value="展馆陈列">展馆陈列</label>
+              <label class="choice"><input type="radio" name="usage" value="研学活动">研学活动</label>
+              <label class="choice"><input type="radio" name="usage" value="单位福利">单位福利</label>
+            </div>
+            <span class="err-msg"></span>
+          </div>
+
+          <div class="field span-2">
+            <span class="label">需要的服务（可多选）</span>
+            <div class="choice-row" role="group" aria-label="需要的服务">
+              <label class="choice"><input type="checkbox" name="service" value="印单位标识">印单位标识</label>
+              <label class="choice"><input type="checkbox" name="service" value="定制礼盒">定制礼盒</label>
+              <label class="choice"><input type="checkbox" name="service" value="配套教案">配套教案</label>
+              <label class="choice"><input type="checkbox" name="service" value="开具发票">开具发票</label>
+              <label class="choice"><input type="checkbox" name="service" value="送货上门">送货上门</label>
+            </div>
+          </div>
+
+          <div class="field span-2">
+            <label for="ofNote">备注说明</label>
+            <textarea id="ofNote" name="note" placeholder="需要的品类、期望到货时间、其他要求都可以写在这里"></textarea>
+            <span class="hint">选填。写清楚需求，报价会更准确。</span>
+          </div>
+        </div>
+
+        <div class="form-actions">
+          <button class="btn btn-primary btn-lg" type="submit">提交订购意向</button>
+          <button class="btn btn-ghost" type="reset">清空重填</button>
+          <span class="form-note">提交后不会自动扣款，付款方式另行确认。</span>
+        </div>
+        <div class="form-result" role="status"></div>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<!-- 购物车抽屉 -->
+<div class="drawer-mask" id="drawerMask"></div>
+<aside class="drawer" id="cartDrawer" aria-label="购物车">
+  <div class="drawer-head">
+    <h3>购物车</h3>
+    <button class="icon-btn" type="button" id="cartClose" aria-label="关闭购物车">
+      <svg viewBox="0 0 24 24" stroke-width="1.8" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+  </div>
+  <div class="drawer-body" id="cartBody"></div>
+  <div class="drawer-foot">
+    <div class="drawer-total">
+      <span>合计</span>
+      <span class="price-now num" id="cartTotal">¥0</span>
+    </div>
+    <button class="btn btn-primary btn-block btn-lg" type="button" id="cartCheckout">去填写订购信息</button>
+  </div>
+</aside>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="brand">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg" focusable="false">
+              <defs>
+                <linearGradient id="bmR-f" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0" stop-color="#C95543"/>
+                  <stop offset="0.48" stop-color="#B2342E"/>
+                  <stop offset="1" stop-color="#74191F"/>
+                </linearGradient>
+                <linearGradient id="bmG-f" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0" stop-color="#F5E4B5"/>
+                  <stop offset="0.5" stop-color="#D9BC7E"/>
+                  <stop offset="1" stop-color="#A9813C"/>
+                </linearGradient>
+                <linearGradient id="bmP-f" x1="0" y1="0" x2="1" y2="0">
+                  <stop offset="0" stop-color="#9A7A38"/>
+                  <stop offset="0.45" stop-color="#DEBF85"/>
+                  <stop offset="1" stop-color="#AF8A41"/>
+                </linearGradient>
+              </defs>
+              <g class="bm-flag">
+                <path d="M9 9.6C14.5 12.4 19.5 6.4 26.5 8c5 1.2 9.5 4 15.1 2.2L34.8 19.6l7.8 9.8c-6.6.2-11 4.8-17.2 2.6-6.2-2.2-11.2.6-16.4-1.6z" fill="url(#bmR-f)"/>
+                <path d="M23.6 12.8l1.79 4.13 4.49.43-3.38 2.98.98 4.4-3.88-2.29-3.88 2.29.98-4.4-3.38-2.98 4.49-.43z" fill="url(#bmG-f)"/>
+              </g>
+              <rect x="6.4" y="7.4" width="2.8" height="36.2" rx="1.4" fill="url(#bmP-f)"/>
+              <circle cx="7.8" cy="6.3" r="2.5" fill="url(#bmG-f)"/>
+            </svg>
+          </span>
+          <span class="brand-text">
+            <span class="brand-name">红创云</span>
+            <span class="brand-sub">红色文创信息化服务平台</span>
+          </span>
+        </div>
+        <p>面向展馆、学校与企事业单位的红色文创信息化解决方案，提供产品展示、在线商城、思政专题与数字资源服务。</p>
+      </div>
+      <div class="footer-col">
+        <h4>平台板块</h4>
+        <ul>
+          <li><a href="showcase.html">文创展示</a></li>
+          <li><a href="mall.html">红色商城</a></li>
+          <li><a href="promo.html">思政专题</a></li>
+          <li><a href="classroom.html">红色课堂</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>服务支持</h4>
+        <ul>
+          <li><a href="data.html">数说文创</a></li>
+          <li><a href="about.html">关于我们</a></li>
+          <li><a href="contact.html">预约合作</a></li>
+          <li><a href="about.html#sources">素材来源</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>联系方式</h4>
+        <ul class="footer-contact">
+          <li>地址：河北省石家庄市学府路 16 号</li>
+          <li>电话：0311-8860-2026</li>
+          <li>邮箱：service@hongchuang.cn</li>
+          <li>工作时间：周一至周五 9:00–17:30</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 红创云 · 红色文创信息化服务平台　保留所有权利</span>
+      <span class="footer-credit">本站历史影像与图片素材来自维基共享资源（Wikimedia Commons），采用公有领域或知识共享授权，详见「素材来源」。</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" type="button" aria-label="返回顶部">
+  <svg viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+</button>
+
+<script src="js/main.js"></script>
+<script src="js/mall.js"></script>
+</body>
+</html>

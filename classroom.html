@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="红色课堂：在线观看红色历史影像、聆听主题音频，含三节图文课程与学习笔记。">
+  <title>红色课堂 · 红创云</title>
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/layout.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav">
+    <a href="index.html" class="brand" aria-label="红创云首页">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg" focusable="false">
+          <defs>
+            <linearGradient id="bmR-h" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#C95543"/>
+              <stop offset="0.48" stop-color="#B2342E"/>
+              <stop offset="1" stop-color="#74191F"/>
+            </linearGradient>
+            <linearGradient id="bmG-h" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#F5E4B5"/>
+              <stop offset="0.5" stop-color="#D9BC7E"/>
+              <stop offset="1" stop-color="#A9813C"/>
+            </linearGradient>
+            <linearGradient id="bmP-h" x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0" stop-color="#9A7A38"/>
+              <stop offset="0.45" stop-color="#DEBF85"/>
+              <stop offset="1" stop-color="#AF8A41"/>
+            </linearGradient>
+          </defs>
+          <g class="bm-flag">
+            <path d="M9 9.6C14.5 12.4 19.5 6.4 26.5 8c5 1.2 9.5 4 15.1 2.2L34.8 19.6l7.8 9.8c-6.6.2-11 4.8-17.2 2.6-6.2-2.2-11.2.6-16.4-1.6z" fill="url(#bmR-h)"/>
+            <path d="M23.6 12.8l1.79 4.13 4.49.43-3.38 2.98.98 4.4-3.88-2.29-3.88 2.29.98-4.4-3.38-2.98 4.49-.43z" fill="url(#bmG-h)"/>
+          </g>
+          <rect x="6.4" y="7.4" width="2.8" height="36.2" rx="1.4" fill="url(#bmP-h)"/>
+          <circle cx="7.8" cy="6.3" r="2.5" fill="url(#bmG-h)"/>
+        </svg>
+      </span>
+      <span class="brand-text">
+        <span class="brand-name">红创云</span>
+        <span class="brand-sub">RED CULTURE · 红色文创信息化</span>
+      </span>
+    </a>
+    <button class="nav-toggle" type="button" aria-label="打开菜单" aria-expanded="false" aria-controls="navMenu">
+      <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    <nav class="nav-menu" id="navMenu" aria-label="主导航">
+      <a class="nav-link" href="index.html">首页</a>
+      <a class="nav-link" href="showcase.html">文创展示</a>
+      <a class="nav-link" href="mall.html">红色商城</a>
+      <a class="nav-link" href="promo.html">思政专题</a>
+      <a class="nav-link" href="classroom.html">红色课堂</a>
+      <a class="nav-link" href="data.html">数说文创</a>
+      <a class="nav-link" href="about.html">关于我们</a>
+      <a class="nav-cta" href="contact.html">预约合作</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <section class="page-hero">
+    <div class="container">
+      <span class="eyebrow">CLASSROOM · 红色课堂</span>
+      <h1>红色课堂</h1>
+      <p class="lead">三节图文课，配历史影像与主题音频。内容依据公开党史资料编写，老师可以直接拿去上课。</p>
+    </div>
+  </section>
+
+  <div class="container">
+    <nav class="crumb" aria-label="面包屑">
+      <a href="index.html">首页</a>
+      <span class="sep">/</span>
+      <span>红色课堂</span>
+    </nav>
+  </div>
+
+  <!-- 课程主体 -->
+  <section class="section-tight">
+    <div class="container">
+      <div class="lesson-layout">
+
+        <!-- 左侧：视频 + 图文 -->
+        <div id="lessonPanel">
+          <div class="media-card reveal">
+            <video id="lessonVideo" controls preload="metadata" poster="images/yanan-pagoda.jpg"
+                   aria-label="课程影像">
+              <source src="media/video/yanan-1942.webm" type="video/webm">
+              你的浏览器不支持 HTML5 视频播放，请更换浏览器后重试。
+            </video>
+            <div class="media-body">
+              <div class="meta-row" style="margin-bottom:8px">
+                <span class="tag">第 <span id="lessonNo">01</span> 课</span>
+                <span id="lessonMeta">1935—1948 · 视频 1 段 · 配套图文</span>
+              </div>
+              <h4 id="lessonTitle" style="font-size:20px;margin-bottom:8px">第一课　延安岁月：十三年的坚守</h4>
+              <p id="lessonSource" style="font-size:12px;color:var(--ink-300)">本课影像素材来自维基共享资源，详见「素材来源」。</p>
+            </div>
+          </div>
+
+          <!-- 课程正文 -->
+          <div class="card reveal" style="margin-top:var(--sp-5)">
+            <div class="card-body" style="padding:var(--sp-6)">
+              <h3 style="margin-bottom:var(--sp-4)">课程内容</h3>
+              <div id="lessonBody" style="color:var(--ink-700)">
+                <p>1935 年 10 月，中央红军到达陕北。1937 年 1 月，中共中央机关进驻延安。此后十三年，延安成为中共中央所在地。</p>
+                <p>这十三年里，党在这里领导了抗日战争和解放战争，召开了七大和七届二中全会前的多次重要会议，创办了抗日军政大学、鲁迅艺术学院等教育机构。</p>
+                <p>延安的条件很艰苦。住的是窑洞，用的是煤油灯，吃的是小米饭。但也就是在这里，党形成了实事求是的思想路线，积累了执政的经验。</p>
+                <p>今天延安保留着大量革命旧址：宝塔山、枣园、杨家岭、延安革命纪念馆。这些地方不只是历史遗迹，也是理解那段岁月的入口。</p>
+              </div>
+
+              <h4 style="margin:var(--sp-5) 0 var(--sp-3);font-family:var(--font-body)">本课要点</h4>
+              <ul class="split-points" id="lessonPoints">
+                <li>延安时期：从 1935 年 10 月到 1948 年 3 月，共约十三年</li>
+                <li>重要会议：党的七大（1945 年）、七届二中全会（1949 年在西柏坡）</li>
+                <li>教育机构：抗日军政大学、鲁迅艺术学院、延安大学等</li>
+                <li>代表旧址：宝塔山、枣园、杨家岭、王家坪</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- 学习笔记 -->
+          <div class="card reveal" style="margin-top:var(--sp-5)">
+            <div class="card-body" style="padding:var(--sp-6)">
+              <h3 style="margin-bottom:var(--sp-2)">学习笔记</h3>
+              <p style="color:var(--ink-500);font-size:14px;margin-bottom:var(--sp-4)">写下你的想法，笔记会保存在这台设备的浏览器里，下次打开还在。</p>
+              <form id="noteForm">
+                <div class="field">
+                  <label class="sr-only" for="noteText">学习笔记内容</label>
+                  <textarea id="noteText" name="note" placeholder="这节课让你印象最深的是哪一点？"></textarea>
+                </div>
+                <div class="form-actions">
+                  <button class="btn btn-primary" type="submit">保存笔记</button>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+
+        <!-- 右侧：章节列表 + 音频 -->
+        <aside class="lesson-side">
+
+          <!-- 学习进度 -->
+          <div class="card reveal">
+            <div class="card-body">
+              <h4 style="font-family:var(--font-body);margin-bottom:12px">学习进度</h4>
+              <div class="hbar-track" style="margin-bottom:8px">
+                <div class="hbar-fill" id="progressFill" style="width:0"></div>
+              </div>
+              <p class="num" id="progressText" style="font-size:13px;color:var(--ink-500);margin:0">已学 0 / 3 课</p>
+            </div>
+          </div>
+
+          <!-- 章节 -->
+          <div class="reveal">
+            <h4 style="font-family:var(--font-body);margin-bottom:12px">课程目录</h4>
+            <ul class="chapter-list">
+              <li>
+                <button class="chapter-btn is-active" type="button" data-lesson="1">
+                  <span class="chapter-no num">1</span>
+                  <span>
+                    <h5>延安岁月：十三年的坚守</h5>
+                    <p>1935—1948 · 中共中央所在地</p>
+                  </span>
+                </button>
+              </li>
+              <li>
+                <button class="chapter-btn" type="button" data-lesson="2">
+                  <span class="chapter-no num">2</span>
+                  <span>
+                    <h5>长征：二万五千里的选择</h5>
+                    <p>1934—1936 · 战略转移与转折</p>
+                  </span>
+                </button>
+              </li>
+              <li>
+                <button class="chapter-btn" type="button" data-lesson="3">
+                  <span class="chapter-no num">3</span>
+                  <span>
+                    <h5>抗美援朝：保家卫国的抉择</h5>
+                    <p>1950—1953 · 志愿军出国作战</p>
+                  </span>
+                </button>
+              </li>
+            </ul>
+          </div>
+
+          <!-- 主题音频 -->
+          <div class="reveal">
+            <h4 style="font-family:var(--font-body);margin-bottom:12px">主题音频</h4>
+
+            <div class="player" style="margin-bottom:16px">
+              <div class="player-head">
+                <img class="player-cover" src="images/yanan-pagoda.jpg" alt="延安宝塔山">
+                <div class="player-meta">
+                  <h4>《东方红》</h4>
+                  <p>1969 年演唱版本 · 公有领域</p>
+                </div>
+              </div>
+              <audio controls preload="none" aria-label="东方红音频">
+                <source src="media/audio/east-is-red-1969.ogg" type="audio/ogg">
+                你的浏览器不支持音频播放。
+              </audio>
+            </div>
+
+            <div class="player">
+              <div class="player-head">
+                <img class="player-cover" src="images/tiananmen-square.jpg" alt="天安门广场">
+                <div class="player-meta">
+                  <h4>《义勇军进行曲》</h4>
+                  <p>1935 年百代唱片版本 · 公有领域</p>
+                </div>
+              </div>
+              <audio controls preload="none" aria-label="义勇军进行曲音频">
+                <source src="media/audio/volunteers-1935.ogg" type="audio/ogg">
+                你的浏览器不支持音频播放。
+              </audio>
+            </div>
+
+            <p style="font-size:12px;color:var(--ink-300);margin-top:12px;line-height:1.7">
+              音频文件本地存放，离线也能播放。两段音频均为历史录音，播放时会自动暂停另一段。
+            </p>
+          </div>
+
+          <!-- 配套文创 -->
+          <div class="card reveal">
+            <div class="card-media ratio-4x3">
+              <img src="images/product-notebook.jpg" alt="红色记忆硬壳笔记本">
+            </div>
+            <div class="card-body">
+              <span class="tag" style="align-self:flex-start;margin-bottom:8px">配套文创</span>
+              <h3>红色记忆手账</h3>
+              <p>内页含长征路线图与时间轴，可以配合这三节课使用。</p>
+              <div class="card-foot">
+                <span class="price-now"><small>¥</small>58</span>
+                <a class="card-link" href="mall.html">去商城
+                  <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+                </a>
+              </div>
+            </div>
+          </div>
+
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- 影像资料库 -->
+  <section class="section section-alt">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Archive</span>
+        <h2>影像资料库</h2>
+        <p>三段历史影像，全部本地存放。课堂放映不依赖网络。</p>
+        <div class="rule"></div>
+      </div>
+
+      <div class="grid grid-3 reveal">
+        <article class="media-card">
+          <video controls preload="none" poster="images/yanan-pagoda.jpg" aria-label="毛泽东在延安工作影像">
+            <source src="media/video/yanan-1942.webm" type="video/webm">
+            你的浏览器不支持 HTML5 视频播放。
+          </video>
+          <div class="media-body">
+            <span class="tag" style="margin-bottom:8px">延安时期</span>
+            <h4>毛泽东在延安工作影像</h4>
+            <p>记录延安时期的工作与生活场景，可配合第一课使用。</p>
+          </div>
+        </article>
+
+        <article class="media-card">
+          <video controls preload="none" poster="images/long-march-start.jpg" aria-label="志愿军烈士遗物影像">
+            <source src="media/video/martyrs-seal.webm" type="video/webm">
+            你的浏览器不支持 HTML5 视频播放。
+          </video>
+          <div class="media-body">
+            <span class="tag" style="margin-bottom:8px">烈士纪念</span>
+            <h4>志愿军烈士遗物中的印章</h4>
+            <p>第七批在韩志愿军烈士遗物中发现人名印章，见证归国历程。</p>
+          </div>
+        </article>
+
+        <article class="media-card">
+          <video controls preload="none" poster="images/tiananmen-square.jpg" aria-label="长津湖战地记者访谈">
+            <source src="media/video/changjinhun-interview.webm" type="video/webm">
+            你的浏览器不支持 HTML5 视频播放。
+          </video>
+          <div class="media-body">
+            <span class="tag" style="margin-bottom:8px">口述历史</span>
+            <h4>长津湖战地记者访谈</h4>
+            <p>92 岁战地记者讲述战场经历，可配合第三课使用。</p>
+          </div>
+        </article>
+      </div>
+
+      <p class="data-note reveal" style="max-width:860px;margin:var(--sp-5) auto 0">
+        影像素材说明：以上三段视频来自维基共享资源（Wikimedia Commons），分别采用公有领域与知识共享授权。文件已下载到本地 media/video 目录，不依赖外部网络。完整授权信息见「关于我们 · 素材来源」。
+      </p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="brand">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg" focusable="false">
+              <defs>
+                <linearGradient id="bmR-f" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0" stop-color="#C95543"/>
+                  <stop offset="0.48" stop-color="#B2342E"/>
+                  <stop offset="1" stop-color="#74191F"/>
+                </linearGradient>
+                <linearGradient id="bmG-f" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0" stop-color="#F5E4B5"/>
+                  <stop offset="0.5" stop-color="#D9BC7E"/>
+                  <stop offset="1" stop-color="#A9813C"/>
+                </linearGradient>
+                <linearGradient id="bmP-f" x1="0" y1="0" x2="1" y2="0">
+                  <stop offset="0" stop-color="#9A7A38"/>
+                  <stop offset="0.45" stop-color="#DEBF85"/>
+                  <stop offset="1" stop-color="#AF8A41"/>
+                </linearGradient>
+              </defs>
+              <g class="bm-flag">
+                <path d="M9 9.6C14.5 12.4 19.5 6.4 26.5 8c5 1.2 9.5 4 15.1 2.2L34.8 19.6l7.8 9.8c-6.6.2-11 4.8-17.2 2.6-6.2-2.2-11.2.6-16.4-1.6z" fill="url(#bmR-f)"/>
+                <path d="M23.6 12.8l1.79 4.13 4.49.43-3.38 2.98.98 4.4-3.88-2.29-3.88 2.29.98-4.4-3.38-2.98 4.49-.43z" fill="url(#bmG-f)"/>
+              </g>
+              <rect x="6.4" y="7.4" width="2.8" height="36.2" rx="1.4" fill="url(#bmP-f)"/>
+              <circle cx="7.8" cy="6.3" r="2.5" fill="url(#bmG-f)"/>
+            </svg>
+          </span>
+          <span class="brand-text">
+            <span class="brand-name">红创云</span>
+            <span class="brand-sub">红色文创信息化服务平台</span>
+          </span>
+        </div>
+        <p>面向展馆、学校与企事业单位的红色文创信息化解决方案，提供产品展示、在线商城、思政专题与数字资源服务。</p>
+      </div>
+      <div class="footer-col">
+        <h4>平台板块</h4>
+        <ul>
+          <li><a href="showcase.html">文创展示</a></li>
+          <li><a href="mall.html">红色商城</a></li>
+          <li><a href="promo.html">思政专题</a></li>
+          <li><a href="classroom.html">红色课堂</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>服务支持</h4>
+        <ul>
+          <li><a href="data.html">数说文创</a></li>
+          <li><a href="about.html">关于我们</a></li>
+          <li><a href="contact.html">预约合作</a></li>
+          <li><a href="about.html#sources">素材来源</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>联系方式</h4>
+        <ul class="footer-contact">
+          <li>地址：河北省石家庄市学府路 16 号</li>
+          <li>电话：0311-8860-2026</li>
+          <li>邮箱：service@hongchuang.cn</li>
+          <li>工作时间：周一至周五 9:00–17:30</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 红创云 · 红色文创信息化服务平台　保留所有权利</span>
+      <span class="footer-credit">本站历史影像与图片素材来自维基共享资源（Wikimedia Commons），采用公有领域或知识共享授权，详见「素材来源」。</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" type="button" aria-label="返回顶部">
+  <svg viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+</button>
+
+<script src="js/main.js"></script>
+<script src="js/classroom.js"></script>
+</body>
+</html>
