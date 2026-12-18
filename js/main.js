@@ -112,6 +112,60 @@
     });
   }
 
+  /* ---------- 阅读进度条（质感动效层） ---------- */
+  function initScrollProgress() {
+    var bar = document.createElement('div');
+    bar.className = 'scroll-progress';
+    bar.setAttribute('aria-hidden', 'true');
+    var fill = document.createElement('span');
+    bar.appendChild(fill);
+    document.body.appendChild(bar);
+
+    var ticking = false;
+    function update() {
+      ticking = false;
+      var doc = document.documentElement;
+      var max = doc.scrollHeight - window.innerHeight;
+      var p = max > 0 ? Math.min(1, Math.max(0, window.scrollY / max)) : 0;
+      fill.style.transform = 'scaleX(' + p.toFixed(4) + ')';
+    }
+    function onScroll() {
+      if (!ticking) {
+        ticking = true;
+        window.requestAnimationFrame(update);
+      }
+    }
+    window.addEventListener('scroll', onScroll, { passive: true });
+    window.addEventListener('resize', onScroll);
+    update();
+  }
+
+  /* ---------- 卡片光斑跟随（仅精确指针设备） ---------- */
+  function initPointerGlow() {
+    if (!window.matchMedia || !window.matchMedia('(hover: hover) and (pointer: fine)').matches) return;
+    var sel = '.card, .quick-item, .feature-box, .story-main, .story-row, .form-card, .chart-box, .stat, .media-card, .player, .chapter-btn, .doc-list li, .promo-pack, .promo-rules, .kpi-band, .side-nav, .coupon, .cart-trigger';
+    var current = null;
+    var raf = 0;
+    var px = 0;
+    var py = 0;
+
+    document.addEventListener('pointermove', function (e) {
+      var t = e.target && e.target.closest ? e.target.closest(sel) : null;
+      current = t;
+      if (!t) return;
+      px = e.clientX;
+      py = e.clientY;
+      if (raf) return;
+      raf = window.requestAnimationFrame(function () {
+        raf = 0;
+        if (!current) return;
+        var r = current.getBoundingClientRect();
+        current.style.setProperty('--mx', Math.round(px - r.left) + 'px');
+        current.style.setProperty('--my', Math.round(py - r.top) + 'px');
+      });
+    }, { passive: true });
+  }
+
   /* ---------- 淡入显现 ---------- */
   function initReveal() {
     var items = document.querySelectorAll('.reveal');
@@ -706,6 +760,8 @@
   function boot() {
     initNav();
     initBackTop();
+    initScrollProgress();
+    initPointerGlow();
     initReveal();
     initCarousel();
     initDeck();
